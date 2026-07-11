@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783742738.5424876,
+            "stop": 1783742738.588695
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0010993329999564594,
+                "start": 1783742738.5586376,
+                "stop": 1783742738.5604656,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0011781359999076813,
+                "start": 1783742738.5608594,
+                "stop": 1783742738.585177,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"instruction.md: counts total requests\"\"\"\n        data = json.load(open(\"/app/report.json\"))\n>       assert data[\"total_requests\"] == 6\nE       assert 18 == 6\n\n/tests/test_outputs.py:11: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.0007560209999155632,
+                "start": 1783742738.5855718,
+                "stop": 1783742738.5868065,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.0006865650002509938,
+                "start": 1783742738.5871284,
+                "stop": 1783742738.5882359,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
